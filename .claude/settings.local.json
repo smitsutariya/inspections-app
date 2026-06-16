@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python3 -c ' *)",
+      "Bash(npx tsc *)",
+      "Bash(npx next *)",
+      "Bash(ls /Users/smit/Desktop/*.png /Users/smit/Desktop/*.jpg /Users/smit/Desktop/*.jpeg 2>/dev/null | head -10)",
+      "Bash(mkdir -p /Users/smit/inspections-app/app/sign/pm/\\\\[token\\\\])",
+      "mcp__862be657-7509-49be-a67b-9724e1ad026f__execute_sql",
+      "Bash(vercel --yes)",
+      "mcp__862be657-7509-49be-a67b-9724e1ad026f__apply_migration"
+    ]
+  }
+}
